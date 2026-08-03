@@ -1,11 +1,11 @@
-# Arquivos de cache e bytecode do Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Pastas de ambiente virtual
-.env
-.venv
-env/
+*.py[cod]
+.venv/
 venv/
+env/
+.env
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
